@@ -20,7 +20,7 @@ To get the application running on your local machine, follow these steps:
 
 1. Clone the repository to your local machine.
     ```
-    git clone https://github.com/itu-itis21-gursu20/mern_yt_clone.git
+    git clone https://github.com/itu-itis21-gursu20/mern-youtube-clone.git
     ```
 
 2. Install dependencies in both the `api/`, `client/` and `admin/` directories.
